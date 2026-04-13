@@ -1,4 +1,6 @@
 {
+    "name": "skimsafe/klarna-order-management-for-woocommerce",
+    "type": "wordpress-plugin",
     "require-dev": {
         "wp-coding-standards/wpcs": "^2.3",
         "php-stubs/woocommerce-stubs": "^10.4"

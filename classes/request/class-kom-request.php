@@ -152,13 +152,8 @@ abstract class KOM_Request {
 	 * @return string The domain to use for the request.
 	 */
 	public static function get_api_domain( $klarna_variant = 'klarna_payments' ) {
-		// If the klarna variant is not KCO, return klarna.com.
-		if ( 'kco' !== $klarna_variant ) {
-			return 'klarna.com';
-		}
-
-		// If the variant is KCO, return kustom.co.
-		return 'kustom.co';
+		// Both KCO and Klarna Payments now use kustom.co for order management.
+    	return 'kustom.co';
 	}
 
 	/**
